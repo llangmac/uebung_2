@@ -6,7 +6,7 @@ public class H3_main {
 
     static int i, j, k;
 
-    public static void main() {
+    public static void main(String[] args) {
 
         //Generate random numbers for i, j
         i = RandomGenerator.getDefault().nextInt(400);
